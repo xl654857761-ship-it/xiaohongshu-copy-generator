@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>红薯文案 - 小红书爆款文案生成器</title>
+    <meta
+      name="description"
+      content="红薯文案：一键生成小红书种草文案。支持种草风、测评风、故事风、干货风，智能字数统计、分块复制、分享图片与收藏管理。"
+    />
+    <meta
+      name="keywords"
+      content="小红书文案,爆款文案,种草文案,红薯文案,文案生成器,小红书运营"
+    />
+    <meta name="author" content="红薯文案" />
+    <meta name="theme-color" content="#FF2442" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="红薯文案 - 小红书爆款文案生成器" />
+    <meta
+      property="og:description"
+      content="输入商品信息，一键生成标题、正文与话题标签。支持四种风格、字数优化提示、图片分享与收藏夹。"
+    />
+    <meta property="og:site_name" content="红薯文案" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="红薯文案 - 小红书爆款文案生成器" />
+    <meta
+      name="twitter:description"
+      content="一键生成小红书爆款文案，粉色清新界面，支持收藏与分享图片。"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <style>
+      :root {
+        --xhs-pink: #ff2442;
+        --xhs-pink-light: #ff6b81;
+        --xhs-pink-soft: #fff0f3;
+        --xhs-bg: #fff5f7;
+        --text: #333333;
+        --muted: #999999;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background-color: var(--xhs-bg);
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Boot screen — shown until React mounts */
+      .boot-screen {
+        min-height: 100vh;
+        background: var(--xhs-bg);
+      }
+
+      .boot-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 24px;
+        height: 64px;
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid #ffe8ee;
+      }
+
+      .boot-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--xhs-pink);
+      }
+
+      .boot-main {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 32px 24px;
+      }
+
+      .boot-title {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+
+      .boot-title h1 {
+        font-size: 22px;
+        margin: 0 0 8px;
+        color: var(--text);
+      }
+
+      .boot-title p {
+        font-size: 14px;
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .boot-features {
+        background: #fff;
+        border: 1px solid #ffe8ee;
+        border-radius: 24px;
+        padding: 24px;
+        box-shadow: 0 1px 3px rgba(255, 36, 66, 0.06);
+      }
+
+      .boot-features-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 20px;
+      }
+
+      .boot-features-head h2 {
+        font-size: 16px;
+        margin: 0;
+      }
+
+      .boot-badge {
+        font-size: 10px;
+        font-weight: 600;
+        color: var(--xhs-pink);
+        background: var(--xhs-pink-soft);
+        padding: 2px 8px;
+        border-radius: 999px;
+      }
+
+      .boot-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+      }
+
+      .boot-card {
+        border: 1px solid #ffe8ee;
+        border-radius: 16px;
+        padding: 16px;
+        background: linear-gradient(180deg, rgba(255, 240, 243, 0.6) 0%, #fff 100%);
+      }
+
+      .boot-card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: 12px;
+      }
+
+      .boot-card-icon {
+        font-size: 24px;
+        line-height: 1;
+      }
+
+      .boot-card-tag {
+        font-size: 10px;
+        font-weight: 500;
+        color: var(--xhs-pink);
+        background: #fff;
+        border: 1px solid #ffd6e0;
+        padding: 2px 8px;
+        border-radius: 999px;
+      }
+
+      .boot-card h3 {
+        font-size: 14px;
+        font-weight: 700;
+        margin: 0 0 6px;
+      }
+
+      .boot-card p {
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      .boot-loading {
+        text-align: center;
+        margin-top: 28px;
+        font-size: 14px;
+        color: var(--xhs-pink);
+        animation: boot-pulse 1.5s ease-in-out infinite;
+      }
+
+      @keyframes boot-pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-screen" id="boot-screen">
+        <header class="boot-header">
+          <div class="boot-logo">
+            <span>🍠</span>
+            <span>红薯文案</span>
+          </div>
+        </header>
+        <main class="boot-main">
+          <div class="boot-title">
+            <h1>小红书爆款文案生成器</h1>
+            <p>种草 · 测评 · 故事 · 干货，四种风格一键生成</p>
+          </div>
+
+          <section class="boot-features" aria-label="四项全新优化">
+            <div class="boot-features-head">
+              <span>✨</span>
+              <h2>四项全新优化</h2>
+              <span class="boot-badge">NEW</span>
+            </div>
+            <div class="boot-grid">
+              <article class="boot-card" id="word-count">
+                <div class="boot-card-top">
+                  <span class="boot-card-icon">📊</span>
+                  <span class="boot-card-tag">字数优化</span>
+                </div>
+                <h3>智能字数统计</h3>
+                <p>实时显示正文字数，对照小红书最佳范围 150–300 字，偏短/偏长自动提示。</p>
+              </article>
+              <article class="boot-card" id="separate-copy">
+                <div class="boot-card-top">
+                  <span class="boot-card-icon">📋</span>
+                  <span class="boot-card-tag">分块复制</span>
+                </div>
+                <h3>单独复制</h3>
+                <p>标题、正文、标签均可一键复制，也可一键复制全文，发布更高效。</p>
+              </article>
+              <article class="boot-card" id="share-image">
+                <div class="boot-card-top">
+                  <span class="boot-card-icon">🖼️</span>
+                  <span class="boot-card-tag">图片导出</span>
+                </div>
+                <h3>分享图片</h3>
+                <p>将文案一键转为小红书风格粉色卡片图，直接保存分享。</p>
+              </article>
+              <article class="boot-card" id="favorites">
+                <div class="boot-card-top">
+                  <span class="boot-card-icon">💖</span>
+                  <span class="boot-card-tag">收藏管理</span>
+                </div>
+                <h3>收藏夹</h3>
+                <p>收藏喜欢的文案，右侧「我的收藏」单独管理，随时回看复用。</p>
+              </article>
+            </div>
+            <p class="boot-loading">🍠 应用加载中…</p>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

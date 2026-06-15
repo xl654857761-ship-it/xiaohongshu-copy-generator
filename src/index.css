@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-xhs-pink: #FF2442;
+  --color-xhs-pink-light: #FF6B81;
+  --color-xhs-pink-soft: #FFF0F3;
+  --color-xhs-bg: #FFF5F7;
+  --color-xhs-text: #333333;
+  --color-xhs-muted: #999999;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-xhs-bg);
+  color: var(--color-xhs-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
